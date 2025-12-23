@@ -1,0 +1,28 @@
+meta {
+  name: createUsers
+  type: http
+  seq: 3
+}
+
+post {
+  url: https://bruno-echo.com/post
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "username": "abhisek",
+    "role": "QA",
+    "experience": 2
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
